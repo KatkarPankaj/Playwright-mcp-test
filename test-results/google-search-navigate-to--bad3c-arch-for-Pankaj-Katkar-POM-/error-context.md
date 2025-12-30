@@ -1,0 +1,65 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - separator [ref=e3]
+    - iframe [ref=e8]:
+      - generic [ref=f2e2]:
+        - generic [ref=f2e3]:
+          - checkbox "I'm not a robot" [ref=f2e7]
+          - generic [ref=f2e10]: I'm not a robot
+        - generic [ref=f2e11]:
+          - generic [ref=f2e14]: reCAPTCHA
+          - generic [ref=f2e15]:
+            - link "Privacy" [ref=f2e16] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/privacy/
+            - text: "-"
+            - link "Terms" [ref=f2e17] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/terms/
+    - separator [ref=e9]
+    - generic [ref=e10]:
+      - text: About this page
+      - text: Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.
+      - link "Why did this happen?" [ref=e11] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e12]:
+        - text: "IP address: 2a02:a441:2343:0:3818:244:bb30:3e34"
+        - text: "Time: 2025-12-30T12:26:46Z"
+        - text: "URL: https://www.google.com/search?q=Pankaj+Katkar&sca_esv=90ecd7b778e2c380&source=hp&ei=9sRTaZbRLdmwi-gP2uK6gAE&iflsig=AOw8s4IAAAAAaVPTBgluHYWu76hn-fFxo4KcOfxRlFVq&ved=0ahUKEwiWpLjBp-WRAxVZ2AIHHVqxDhAQ4dUDCBQ&uact=5&oq=Pankaj+Katkar&gs_lp=Egdnd3Mtd2l6Ig1QYW5rYWogS2F0a2FySA5QAFgAcAB4AJABAJgBAKABAKoBALgBA8gBAPgBAZgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAIAIAA&sclient=gws-wiz&sei=BsVTaabBFdrKi-gP_5fl-AQ"
+  - iframe [active] [ref=e16]:
+    - dialog [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e7]:
+          - text: Select all squares with
+          - strong [ref=f5e8]: motorcycles
+          - generic [ref=f5e9]: If there are none, click skip
+        - table [ref=f5e12]:
+          - rowgroup [ref=f5e13]:
+            - row [ref=f5e14]:
+              - button [ref=f5e15]
+              - button [ref=f5e18]
+              - button [ref=f5e21]
+              - button [ref=f5e24]
+            - row [ref=f5e27]:
+              - button [ref=f5e28]
+              - button [ref=f5e32]
+              - button [ref=f5e36]
+              - button [ref=f5e39]
+            - row [ref=f5e42]:
+              - button [ref=f5e43]
+              - button [ref=f5e46]
+              - button [active] [ref=f5e49]
+              - button [ref=f5e53]
+            - row [ref=f5e56]:
+              - button [ref=f5e57]
+              - button [ref=f5e60]
+              - button [ref=f5e63]
+              - button [ref=f5e66]
+      - generic [ref=f5e72]:
+        - generic [ref=f5e73]:
+          - button "Get a new challenge" [ref=f5e75] [cursor=pointer]
+          - button "Get an audio challenge" [ref=f5e77] [cursor=pointer]
+          - button "Help" [ref=f5e79] [cursor=pointer]
+        - button "Verify" [ref=f5e81] [cursor=pointer]
+```
